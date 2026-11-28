@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [PVC stuck in Pending? | DevOps Interview Q39 #shorts](https://www.youtube.com/shorts/cJbseXxn6kw)
+- [Batch 16 Starts TODAY 🚀 DevSecOps + Cloud + AI Bootcamp | Live at 8 PM IST #shorts](https://www.youtube.com/shorts/jE2eekBXKps)
 - [Helm release stuck in pending-upgrade? | DevOps Interview Q38 #shorts](https://www.youtube.com/shorts/c-pYa7GqV3Y)
 - [ArgoCD app stuck OutOfSync? | DevOps Interview Q37 #shorts](https://www.youtube.com/shorts/l63mqWU6mtQ)
 - [Azure DevOps End To End Corporate Project | Multi Environment](https://www.youtube.com/watch?v=gjg7AjTyHx0)
-- [Which Git branching strategy? | DevOps Interview Q36 #shorts](https://www.youtube.com/shorts/AN-za7XsaWM)
-- [DB migration without downtime? | DevOps Interview Q35 #shorts](https://www.youtube.com/shorts/A9Sg0DQHcns)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
