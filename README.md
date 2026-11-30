@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [Trivy found a CRITICAL CVE? | DevOps Interview Q44 #shorts](https://www.youtube.com/shorts/L92ANsd8zwc)
+- [Quality gate failed? | DevOps Interview Q43 #shorts](https://www.youtube.com/shorts/RkwlVpDI87w)
+- [Container runs as root? | DevOps Interview Q42 #shorts](https://www.youtube.com/shorts/P6Xr-0psDe4)
 - [kubectl says Forbidden? | DevOps Interview Q41 #shorts](https://www.youtube.com/shorts/VU6rSijQDn8)
 - [Pods keep getting Evicted? | DevOps Interview Q40 #shorts](https://www.youtube.com/shorts/Cv8GNBhWTj0)
-- [PVC stuck in Pending? | DevOps Interview Q39 #shorts](https://www.youtube.com/shorts/cJbseXxn6kw)
-- [Batch 16 Starts TODAY 🚀 DevSecOps + Cloud + AI Bootcamp | Live at 8 PM IST #shorts](https://www.youtube.com/shorts/jE2eekBXKps)
-- [Helm release stuck in pending-upgrade? | DevOps Interview Q38 #shorts](https://www.youtube.com/shorts/c-pYa7GqV3Y)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
