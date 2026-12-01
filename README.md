@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [Ansible playbook not idempotent? | DevOps Interview Q46 #shorts](https://www.youtube.com/shorts/KW_o7eIx6Vo)
+- [Config for dev, QA &amp; prod? | DevOps Interview Q45 #shorts](https://www.youtube.com/shorts/HvmC5y3UnhU)
 - [Trivy found a CRITICAL CVE? | DevOps Interview Q44 #shorts](https://www.youtube.com/shorts/L92ANsd8zwc)
 - [Quality gate failed? | DevOps Interview Q43 #shorts](https://www.youtube.com/shorts/RkwlVpDI87w)
 - [Container runs as root? | DevOps Interview Q42 #shorts](https://www.youtube.com/shorts/P6Xr-0psDe4)
-- [kubectl says Forbidden? | DevOps Interview Q41 #shorts](https://www.youtube.com/shorts/VU6rSijQDn8)
-- [Pods keep getting Evicted? | DevOps Interview Q40 #shorts](https://www.youtube.com/shorts/Cv8GNBhWTj0)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
