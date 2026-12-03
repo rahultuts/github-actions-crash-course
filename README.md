@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [Script says Permission denied? | DevOps Interview Q48 #shorts](https://www.youtube.com/shorts/I0SLmB-Fgr8)
+- [I Built a FREE DevOps Interview Prep Platform | DevOps Shack](https://www.youtube.com/watch?v=320wU8z7I_0)
+- [Address already in use? | DevOps Interview Q47 #shorts](https://www.youtube.com/shorts/gi7hXeE1Rq0)
 - [Ansible playbook not idempotent? | DevOps Interview Q46 #shorts](https://www.youtube.com/shorts/KW_o7eIx6Vo)
 - [Config for dev, QA &amp; prod? | DevOps Interview Q45 #shorts](https://www.youtube.com/shorts/HvmC5y3UnhU)
-- [Trivy found a CRITICAL CVE? | DevOps Interview Q44 #shorts](https://www.youtube.com/shorts/L92ANsd8zwc)
-- [Quality gate failed? | DevOps Interview Q43 #shorts](https://www.youtube.com/shorts/RkwlVpDI87w)
-- [Container runs as root? | DevOps Interview Q42 #shorts](https://www.youtube.com/shorts/P6Xr-0psDe4)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
