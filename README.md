@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [Auto Scaling group won&#39;t launch? | DevOps Interview Q50 #shorts](https://www.youtube.com/shorts/6CY7aRu3fQA)
+- [Cron job never runs? | DevOps Interview Q49 #shorts](https://www.youtube.com/shorts/TvyfvPifuPc)
 - [Script says Permission denied? | DevOps Interview Q48 #shorts](https://www.youtube.com/shorts/I0SLmB-Fgr8)
 - [I Built a FREE DevOps Interview Prep Platform | DevOps Shack](https://www.youtube.com/watch?v=320wU8z7I_0)
 - [Address already in use? | DevOps Interview Q47 #shorts](https://www.youtube.com/shorts/gi7hXeE1Rq0)
-- [Ansible playbook not idempotent? | DevOps Interview Q46 #shorts](https://www.youtube.com/shorts/KW_o7eIx6Vo)
-- [Config for dev, QA &amp; prod? | DevOps Interview Q45 #shorts](https://www.youtube.com/shorts/HvmC5y3UnhU)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
