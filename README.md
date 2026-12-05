@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [Production is down: first 5 minutes? | DevOps Interview Q53 #shorts](https://www.youtube.com/shorts/7oLgqo-fcW4)
+- [Your AWS region goes down? | DevOps Interview Q52 #shorts](https://www.youtube.com/shorts/4Hdij0m1G6o)
+- [Upgrade Kubernetes without downtime? | DevOps Interview Q51 #shorts](https://www.youtube.com/shorts/ucib88DALfM)
 - [Auto Scaling group won&#39;t launch? | DevOps Interview Q50 #shorts](https://www.youtube.com/shorts/6CY7aRu3fQA)
 - [Cron job never runs? | DevOps Interview Q49 #shorts](https://www.youtube.com/shorts/TvyfvPifuPc)
-- [Script says Permission denied? | DevOps Interview Q48 #shorts](https://www.youtube.com/shorts/I0SLmB-Fgr8)
-- [I Built a FREE DevOps Interview Prep Platform | DevOps Shack](https://www.youtube.com/watch?v=320wU8z7I_0)
-- [Address already in use? | DevOps Interview Q47 #shorts](https://www.youtube.com/shorts/gi7hXeE1Rq0)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
