@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [EC2, Lambda or ECS: how do you choose? | DevOps Interview S2 Q2 #shorts](https://www.youtube.com/shorts/jD3gJ_vkgRw)
+- [Walk me through your CI/CD pipeline | DevOps Interview S2 Q1 #shorts](https://www.youtube.com/shorts/lcJY6O0MgiE)
 - [Tell me about a production incident &lpar;STAR answer&rpar; | DevOps Interview Q60 #shorts](https://www.youtube.com/shorts/zq-j7G0DZH0)
 - [Pods can&#39;t talk after NetworkPolicy? | DevOps Interview Q59 #shorts](https://www.youtube.com/shorts/GAZpfhwezpI)
 - [Java app memory keeps growing? | DevOps Interview Q58 #shorts](https://www.youtube.com/shorts/Kg_T6IDdMBI)
-- [Secrets in your CI pipeline? | DevOps Interview Q57 #shorts](https://www.youtube.com/shorts/LcgoiIXWr3s)
-- [Terraform for dev, QA &amp; prod? | DevOps Interview Q56 #shorts](https://www.youtube.com/shorts/gvxCNZIbDj4)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
