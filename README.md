@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [How does a git push reach production? | DevOps Interview S2 Q6 #shorts](https://www.youtube.com/shorts/mfbxKYGACxg)
+- [Explain a VPC like I&#39;m new | DevOps Interview S2 Q5 #shorts](https://www.youtube.com/shorts/ZsSD-o_Cs90)
+- [Most Asked Linux Interview Questions Explained | DevOps Interview prep](https://www.youtube.com/watch?v=GvG5g7AIvO4)
 - [Dev to QA to prod: how do you promote? | DevOps Interview S2 Q4 #shorts](https://www.youtube.com/shorts/vtO41lsc_7w)
 - [You type a URL. What happens? | DevOps Interview S2 Q3 #shorts](https://www.youtube.com/shorts/i3d6Zuc10h8)
-- [EC2, Lambda or ECS: how do you choose? | DevOps Interview S2 Q2 #shorts](https://www.youtube.com/shorts/jD3gJ_vkgRw)
-- [Walk me through your CI/CD pipeline | DevOps Interview S2 Q1 #shorts](https://www.youtube.com/shorts/lcJY6O0MgiE)
-- [Tell me about a production incident &lpar;STAR answer&rpar; | DevOps Interview Q60 #shorts](https://www.youtube.com/shorts/zq-j7G0DZH0)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
