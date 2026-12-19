@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [ALB vs NLB: when to use which? | DevOps Interview S2 Q17 #shorts](https://www.youtube.com/shorts/YZnYUiLJRwI)
+- [Walk me through your Dockerfile | DevOps Interview S2 Q16 #shorts](https://www.youtube.com/shorts/mgEIaYyImAM)
+- [30 Days of Interview Prep | Day 4 | Git Interview Questions &lpar;Part 1&rpar;](https://www.youtube.com/watch?v=CB3cVUhEE94)
 - [Your laptop to a running pod | DevOps Interview S2 Q15 #shorts](https://www.youtube.com/shorts/PPGhnt5sdu0)
 - [30 Days of Interview Prep | Day 3 - Linux Interview Questions &lpar;Part 2&rpar;](https://www.youtube.com/watch?v=yKqwO0zVDPs)
-- [Load balancer + Auto Scaling group | DevOps Interview S2 Q14 #shorts](https://www.youtube.com/shorts/mwVxkQ0nsbs)
-- [Terraform in a team without breaking things | DevOps Interview S2 Q13 #shorts](https://www.youtube.com/shorts/Zqk-priS5Is)
-- [What happens when you run docker build? | DevOps Interview S2 Q12 #shorts](https://www.youtube.com/shorts/jErdcUkOlMs)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
