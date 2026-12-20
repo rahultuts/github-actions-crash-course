@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [How did you set up monitoring and alerts? | DevOps Interview S2 Q19 #shorts](https://www.youtube.com/shorts/hlw0Ptphksg)
+- [How does HTTPS keep traffic safe? | DevOps Interview S2 Q18 #shorts](https://www.youtube.com/shorts/YWsngcPG-IM)
+- [30 Days of Interview Prep | Day 5 | Git Interview Questions &lpar;Part 2&rpar;](https://www.youtube.com/watch?v=3vebJvgh5U0)
 - [ALB vs NLB: when to use which? | DevOps Interview S2 Q17 #shorts](https://www.youtube.com/shorts/YZnYUiLJRwI)
 - [Walk me through your Dockerfile | DevOps Interview S2 Q16 #shorts](https://www.youtube.com/shorts/mgEIaYyImAM)
-- [30 Days of Interview Prep | Day 4 | Git Interview Questions &lpar;Part 1&rpar;](https://www.youtube.com/watch?v=CB3cVUhEE94)
-- [Your laptop to a running pod | DevOps Interview S2 Q15 #shorts](https://www.youtube.com/shorts/PPGhnt5sdu0)
-- [30 Days of Interview Prep | Day 3 - Linux Interview Questions &lpar;Part 2&rpar;](https://www.youtube.com/watch?v=yKqwO0zVDPs)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
