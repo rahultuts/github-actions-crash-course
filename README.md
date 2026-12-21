@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [How does Kubernetes bring back a crash? | DevOps Interview S2 Q21 #shorts](https://www.youtube.com/shorts/U8WU2yoJeDo)
+- [RDS vs DynamoDB: how do you choose? | DevOps Interview S2 Q20 #shorts](https://www.youtube.com/shorts/PsubrBxADdk)
 - [How did you set up monitoring and alerts? | DevOps Interview S2 Q19 #shorts](https://www.youtube.com/shorts/hlw0Ptphksg)
 - [How does HTTPS keep traffic safe? | DevOps Interview S2 Q18 #shorts](https://www.youtube.com/shorts/YWsngcPG-IM)
 - [30 Days of Interview Prep | Day 5 | Git Interview Questions &lpar;Part 2&rpar;](https://www.youtube.com/watch?v=3vebJvgh5U0)
-- [ALB vs NLB: when to use which? | DevOps Interview S2 Q17 #shorts](https://www.youtube.com/shorts/YZnYUiLJRwI)
-- [Walk me through your Dockerfile | DevOps Interview S2 Q16 #shorts](https://www.youtube.com/shorts/mgEIaYyImAM)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
