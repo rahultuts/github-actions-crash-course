@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [Which tests run at which stage? | DevOps Interview S2 Q25 #shorts](https://www.youtube.com/shorts/HmCMiQPY99s)
+- [What happens on terraform apply? | DevOps Interview S2 Q24 #shorts](https://www.youtube.com/shorts/X3s6SO5e5CM)
+- [30 Days of Interview Prep | Day 6–8 | Shell Scripting &amp; Networking Interview Questions](https://www.youtube.com/watch?v=bR3UjSMDRQs)
 - [What do you use CloudWatch for? | DevOps Interview S2 Q23 #shorts](https://www.youtube.com/shorts/k3er5LV_-_8)
 - [How do you onboard a new microservice? | DevOps Interview S2 Q22 #shorts](https://www.youtube.com/shorts/8oUYdJKmr6Q)
-- [How does Kubernetes bring back a crash? | DevOps Interview S2 Q21 #shorts](https://www.youtube.com/shorts/U8WU2yoJeDo)
-- [RDS vs DynamoDB: how do you choose? | DevOps Interview S2 Q20 #shorts](https://www.youtube.com/shorts/PsubrBxADdk)
-- [How did you set up monitoring and alerts? | DevOps Interview S2 Q19 #shorts](https://www.youtube.com/shorts/hlw0Ptphksg)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
