@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [DevOps Shack Live 3](https://www.youtube.com/watch?v=SMEQbzlZcrU)
+- [How does Ansible configure a server? | DevOps Interview S2 Q27 #shorts](https://www.youtube.com/shorts/H1ck0Ljcob8)
+- [How does Route 53 point a domain to your app? | DevOps Interview S2 Q26 #shorts](https://www.youtube.com/shorts/-6Jbuti3dkE)
+- [30 Days of Interview Prep | Day 9–12 | Build Tools, CI/CD, DevSecOps &amp; Docker Interview Questions](https://www.youtube.com/watch?v=vTl1WZsj1io)
 - [Which tests run at which stage? | DevOps Interview S2 Q25 #shorts](https://www.youtube.com/shorts/HmCMiQPY99s)
-- [What happens on terraform apply? | DevOps Interview S2 Q24 #shorts](https://www.youtube.com/shorts/X3s6SO5e5CM)
-- [30 Days of Interview Prep | Day 6–8 | Shell Scripting &amp; Networking Interview Questions](https://www.youtube.com/watch?v=bR3UjSMDRQs)
-- [What do you use CloudWatch for? | DevOps Interview S2 Q23 #shorts](https://www.youtube.com/shorts/k3er5LV_-_8)
-- [How do you onboard a new microservice? | DevOps Interview S2 Q22 #shorts](https://www.youtube.com/shorts/8oUYdJKmr6Q)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
