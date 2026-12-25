@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
-- [DevOps Shack Live 3](https://www.youtube.com/watch?v=SMEQbzlZcrU)
+- [What is CloudFront, and why use it? | DevOps Interview S2 Q29 #shorts](https://www.youtube.com/shorts/mISFHqGCn40)
+- [Which security scans are in your pipeline? | DevOps Interview S2 Q28 #shorts](https://www.youtube.com/shorts/Ojr4I_SSM-M)
+- [30 Days of Interview Prep | Day 13–17 | Kubernetes, Terraform, Ansible, AWS &amp; Azure Interview Q&amp;A](https://www.youtube.com/watch?v=Xl45owSECT0)
 - [How does Ansible configure a server? | DevOps Interview S2 Q27 #shorts](https://www.youtube.com/shorts/H1ck0Ljcob8)
 - [How does Route 53 point a domain to your app? | DevOps Interview S2 Q26 #shorts](https://www.youtube.com/shorts/-6Jbuti3dkE)
-- [30 Days of Interview Prep | Day 9–12 | Build Tools, CI/CD, DevSecOps &amp; Docker Interview Questions](https://www.youtube.com/watch?v=vTl1WZsj1io)
-- [Which tests run at which stage? | DevOps Interview S2 Q25 #shorts](https://www.youtube.com/shorts/HmCMiQPY99s)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
