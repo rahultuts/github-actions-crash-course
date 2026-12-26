@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [How do developers get access in your team? | DevOps Interview S2 Q31 #shorts](https://www.youtube.com/shorts/G4AG7uF-u78)
+- [How does an alert reach your Slack? | DevOps Interview S2 Q30 #shorts](https://www.youtube.com/shorts/2Y43CczxbOw)
+- [30 Days of Interview Prep | Day 18–21 | Monitoring, Deployments, MLOps &amp; Agentic AI Interview Q&amp;A](https://www.youtube.com/watch?v=YRuhVCxolto)
 - [What is CloudFront, and why use it? | DevOps Interview S2 Q29 #shorts](https://www.youtube.com/shorts/mISFHqGCn40)
 - [Which security scans are in your pipeline? | DevOps Interview S2 Q28 #shorts](https://www.youtube.com/shorts/Ojr4I_SSM-M)
-- [30 Days of Interview Prep | Day 13–17 | Kubernetes, Terraform, Ansible, AWS &amp; Azure Interview Q&amp;A](https://www.youtube.com/watch?v=Xl45owSECT0)
-- [How does Ansible configure a server? | DevOps Interview S2 Q27 #shorts](https://www.youtube.com/shorts/H1ck0Ljcob8)
-- [How does Route 53 point a domain to your app? | DevOps Interview S2 Q26 #shorts](https://www.youtube.com/shorts/-6Jbuti3dkE)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
