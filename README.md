@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [A file lands in S3. How does Lambda run? | DevOps Interview S2 Q33 #shorts](https://www.youtube.com/shorts/T55WGrqL1-4)
+- [Regions vs Availability Zones | DevOps Interview S2 Q32 #shorts](https://www.youtube.com/shorts/JxF8RnkTFpc)
+- [30 Days of Interview Prep | Day 22–25 | 60 Real DevOps Scenario Interview Questions &amp; Answers](https://www.youtube.com/watch?v=gpSC1JpNUNg)
 - [How do developers get access in your team? | DevOps Interview S2 Q31 #shorts](https://www.youtube.com/shorts/G4AG7uF-u78)
 - [How does an alert reach your Slack? | DevOps Interview S2 Q30 #shorts](https://www.youtube.com/shorts/2Y43CczxbOw)
-- [30 Days of Interview Prep | Day 18–21 | Monitoring, Deployments, MLOps &amp; Agentic AI Interview Q&amp;A](https://www.youtube.com/watch?v=YRuhVCxolto)
-- [What is CloudFront, and why use it? | DevOps Interview S2 Q29 #shorts](https://www.youtube.com/shorts/mISFHqGCn40)
-- [Which security scans are in your pipeline? | DevOps Interview S2 Q28 #shorts](https://www.youtube.com/shorts/Ojr4I_SSM-M)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
