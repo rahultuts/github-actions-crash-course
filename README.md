@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [30 Days of Interview Prep | Day 30 | Crack the DevOps Interview: Resume, Projects &amp; Mock Interview](https://www.youtube.com/watch?v=CD0VhsBctew)
+- [How do you organise Helm for many services? | DevOps Interview S2 Q37 #shorts](https://www.youtube.com/shorts/dmeemLJ4fiU)
+- [How does a rolling update replace pods? | DevOps Interview S2 Q36 #shorts](https://www.youtube.com/shorts/OVbNO0SiKqw)
 - [30 Days of Interview Prep | Day 26–29 | 60 DevOps Troubleshooting Interview Questions &amp; Answers](https://www.youtube.com/watch?v=_btDh5wLwk4)
 - [EBS vs EFS vs S3: which storage when? | DevOps Interview S2 Q35 #shorts](https://www.youtube.com/shorts/1RjN-mwVdAk)
-- [How do you keep your AWS bill in control? | DevOps Interview S2 Q34 #shorts](https://www.youtube.com/shorts/bL9PHjBtej4)
-- [A file lands in S3. How does Lambda run? | DevOps Interview S2 Q33 #shorts](https://www.youtube.com/shorts/T55WGrqL1-4)
-- [Regions vs Availability Zones | DevOps Interview S2 Q32 #shorts](https://www.youtube.com/shorts/JxF8RnkTFpc)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
