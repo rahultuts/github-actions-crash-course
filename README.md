@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [How does Argo CD keep the cluster in sync? | DevOps Interview S2 Q39 #shorts](https://www.youtube.com/shorts/Y-qijPq_V_k)
+- [Reach a private EC2 without SSH keys? | DevOps Interview S2 Q38 #shorts](https://www.youtube.com/shorts/wKdv-3WkOEo)
 - [30 Days of Interview Prep | Day 30 | Crack the DevOps Interview: Resume, Projects &amp; Mock Interview](https://www.youtube.com/watch?v=CD0VhsBctew)
 - [How do you organise Helm for many services? | DevOps Interview S2 Q37 #shorts](https://www.youtube.com/shorts/dmeemLJ4fiU)
 - [How does a rolling update replace pods? | DevOps Interview S2 Q36 #shorts](https://www.youtube.com/shorts/OVbNO0SiKqw)
-- [30 Days of Interview Prep | Day 26–29 | 60 DevOps Troubleshooting Interview Questions &amp; Answers](https://www.youtube.com/watch?v=_btDh5wLwk4)
-- [EBS vs EFS vs S3: which storage when? | DevOps Interview S2 Q35 #shorts](https://www.youtube.com/shorts/1RjN-mwVdAk)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
