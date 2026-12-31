@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [How do you host a static website on AWS? | DevOps Interview S2 Q41 #shorts](https://www.youtube.com/shorts/qP2G2Lnoy0U)
+- [The hardest problem you solved | DevOps Interview S2 Q40 #shorts](https://www.youtube.com/shorts/TRkqlSooJNs)
 - [How does Argo CD keep the cluster in sync? | DevOps Interview S2 Q39 #shorts](https://www.youtube.com/shorts/Y-qijPq_V_k)
 - [Reach a private EC2 without SSH keys? | DevOps Interview S2 Q38 #shorts](https://www.youtube.com/shorts/wKdv-3WkOEo)
 - [30 Days of Interview Prep | Day 30 | Crack the DevOps Interview: Resume, Projects &amp; Mock Interview](https://www.youtube.com/watch?v=CD0VhsBctew)
-- [How do you organise Helm for many services? | DevOps Interview S2 Q37 #shorts](https://www.youtube.com/shorts/dmeemLJ4fiU)
-- [How does a rolling update replace pods? | DevOps Interview S2 Q36 #shorts](https://www.youtube.com/shorts/OVbNO0SiKqw)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
