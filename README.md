@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [Where do your application logs go? | DevOps Interview S2 Q43 #shorts](https://www.youtube.com/shorts/hfAt2iBI21E)
+- [Docker Is Not Enough: Complete Kubernetes Architecture Explained](https://www.youtube.com/watch?v=6osTpYHEWcg)
+- [How does a GitHub Actions job run? | DevOps Interview S2 Q42 #shorts](https://www.youtube.com/shorts/fdeYFpINLnU)
 - [How do you host a static website on AWS? | DevOps Interview S2 Q41 #shorts](https://www.youtube.com/shorts/qP2G2Lnoy0U)
 - [The hardest problem you solved | DevOps Interview S2 Q40 #shorts](https://www.youtube.com/shorts/TRkqlSooJNs)
-- [How does Argo CD keep the cluster in sync? | DevOps Interview S2 Q39 #shorts](https://www.youtube.com/shorts/Y-qijPq_V_k)
-- [Reach a private EC2 without SSH keys? | DevOps Interview S2 Q38 #shorts](https://www.youtube.com/shorts/wKdv-3WkOEo)
-- [30 Days of Interview Prep | Day 30 | Crack the DevOps Interview: Resume, Projects &amp; Mock Interview](https://www.youtube.com/watch?v=CD0VhsBctew)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
