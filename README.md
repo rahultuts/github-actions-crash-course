@@ -3,11 +3,11 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 <!-- YOUTUBE:START -->
+- [Docker Full Course in One Shot &lpar;2027&rpar; | Zero to Real Project | 3.5 Hours Hands-On](https://www.youtube.com/watch?v=6MCHaRC4pCA)
+- [How does DNS work, step by step? | DevOps Interview S2 Q45 #shorts](https://www.youtube.com/shorts/hlQSdQP6zoI)
+- [What is an AMI, and why build your own? | DevOps Interview S2 Q44 #shorts](https://www.youtube.com/shorts/p--AVFHqPZ0)
 - [Where do your application logs go? | DevOps Interview S2 Q43 #shorts](https://www.youtube.com/shorts/hfAt2iBI21E)
 - [Docker Is Not Enough: Complete Kubernetes Architecture Explained](https://www.youtube.com/watch?v=6osTpYHEWcg)
-- [How does a GitHub Actions job run? | DevOps Interview S2 Q42 #shorts](https://www.youtube.com/shorts/fdeYFpINLnU)
-- [How do you host a static website on AWS? | DevOps Interview S2 Q41 #shorts](https://www.youtube.com/shorts/qP2G2Lnoy0U)
-- [The hardest problem you solved | DevOps Interview S2 Q40 #shorts](https://www.youtube.com/shorts/TRkqlSooJNs)
 <!-- YOUTUBE:END -->
 
 ## Available Scripts
